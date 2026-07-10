@@ -1,0 +1,8 @@
+# Environnement virtuel Python (server/)
+server/venv/
+server/__pycache__/
+server/*.pyc
+
+# Éditeurs / OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "image": "/static/images/casque-gaming.jpg",
+    "titre": "Casque gaming surround 7.1",
+    "description": "Casque gaming avec son surround virtuel 7.1, micro anti-bruit amovible et coussinets mémoire de forme pour un confort longue durée.",
+    "categorie": "Gaming",
+    "prix": 79.90
+  },
+  {
+    "id": 2,
+    "image": "/static/images/clavier.jpg",
+    "titre": "Clavier mécanique RGB",
+    "description": "Clavier mécanique switchs rouges, rétroéclairage RGB personnalisable et touches anti-ghosting pour un gaming réactif.",
+    "categorie": "Gaming",
+    "prix": 89.90
+  },
+  {
+    "id": 3,
+    "image": "/static/images/disc-dur.jpg",
+    "titre": "Disque dur externe 2To",
+    "description": "Stockage externe 2To, connectique USB 3.0 haut débit, compact et compatible PC/Mac/console.",
+    "categorie": "Informatique",
+    "prix": 74.90
+  },
+  {
+    "id": 4,
+    "image": "/static/images/macR.jpg",
+    "titre": "MacBook Pro Retina reconditionné",
+    "description": "MacBook Pro écran Retina reconditionné, contrôlé et garanti, idéal pour la bureautique comme le développement.",
+    "categorie": "Informatique",
+    "prix": 899.00
+  },
+  {
+    "id": 5,
+    "image": "/static/images/manette.jpg",
+    "titre": "Manette de jeu sans fil",
+    "description": "Manette sans fil ergonomique, double vibration et autonomie 20h, compatible PC et consoles.",
+    "categorie": "Gaming",
+    "prix": 54.90
+  },
+  {
+    "id": 6,
+    "image": "/static/images/pc-gamer.jpg",
+    "titre": "PC Gamer complet RGB",
+    "description": "Tour PC gamer assemblée, éclairage RGB, carte graphique dédiée et refroidissement optimisé pour le jeu en haute résolution.",
+    "categorie": "Gaming",
+    "prix": 1299.00
+  },
+  {
+    "id": 7,
+    "image": "/static/images/plastation.jpg",
+    "titre": "Console PlayStation 5",
+    "description": "Console de salon nouvelle génération, temps de chargement quasi instantané et rendu graphique 4K.",
+    "categorie": "Gaming",
+    "prix": 499.00
+  },
+  {
+    "id": 8,
+    "image": "/static/images/ram.jpg",
+    "titre": "Barrette mémoire RAM 16Go",
+    "description": "Module mémoire RAM 16Go haute fréquence, dissipateur thermique intégré, compatible cartes mères récentes.",
+    "categorie": "Informatique",
+    "prix": 64.90
+  },
+  {
+    "id": 9,
+    "image": "/static/images/setup.jpg",
+    "titre": "Setup gaming complet",
+    "description": "Configuration gaming complète avec écran, éclairage d'ambiance et accessoires assortis pour un poste de jeu immersif.",
+    "categorie": "Gaming",
+    "prix": 349.00
+  },
+  {
+    "id": 10,
+    "image": "/static/images/souris-gaming.jpg",
+    "titre": "Souris gaming haute précision",
+    "description": "Souris gaming capteur optique haute précision, boutons programmables et éclairage RGB personnalisable.",
+    "categorie": "Gaming",
+    "prix": 49.90
+  },
+  {
+    "id": 11,
+    "image": "/static/images/usb.jpg",
+    "titre": "Clé USB 128Go",
+    "description": "Clé USB 128Go compacte, connectique USB 3.0 pour des transferts rapides de vos fichiers.",
+    "categorie": "Informatique",
+    "prix": 19.90
+  },
+  {
+    "id": 12,
+    "image": "/static/images/ventilateur-pc.jpg",
+    "titre": "Ventilateur de refroidissement PC",
+    "description": "Ventilateur additionnel pour boîtier PC, flux d'air optimisé et fonctionnement silencieux pour un meilleur refroidissement.",
+    "categorie": "Informatique",
+    "prix": 29.90
+  }
+]
